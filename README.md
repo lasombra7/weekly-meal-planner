@@ -252,7 +252,7 @@ It is a **data-driven, constraint-based, and extensible planning framework** bui
 - Portion-aware meal generation
 - Persistence and evaluation logic
 
-Version 1.0 focuses on calorie- and protein-driven planning with explainable 
+Version 1.0 focuses on calorie driven and protein driven planning with explainable 
 evaluation metrics. The architecture is intentionally designed to support 
 future multi-objective optimization without disrupting the core system.
 
